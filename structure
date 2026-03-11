@@ -1,0 +1,12 @@
+rubiks-cube-solver/
+
+cube/
+    cube.py        # reprezentacja kostki
+    moves.py       # ruchy kostki
+    solver.py      # algorytm rozwiązujący
+
+ui/
+    gui.py
+
+main.py
+README.md
